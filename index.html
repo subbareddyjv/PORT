@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="description" content="Subbareddy — Aspiring Data Analyst and Data Quality Analyst portfolio." />
+  <title>Subbareddy | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1020;--panel:#111a30;--panel2:#151f38;--text:#eef3ff;--muted:#a6b2ca;--line:rgba(184,204,255,.14);--cyan:#65e6df;--violet:#9a8cff;--pink:#f49ac2;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(105,94,220,.16),transparent 36%),radial-gradient(ellipse at 0% 35%,rgba(43,202,190,.09),transparent 30%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(11,16,32,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.15rem 'Space Grotesk';letter-spacing:.02em}.brand span{color:var(--cyan)}.nav-links{display:flex;gap:28px;align-items:center}.nav-links a{font-size:.9rem;color:var(--muted);transition:.25s}.nav-links a:hover{color:var(--cyan)}.menu-btn{display:none;background:none;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 11px;font-size:1.1rem}.hero{min-height:740px;padding:150px 0 95px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px}.eyebrow{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.17em;font-size:.76rem}.hero h1{font:700 clamp(3rem,7vw,5.8rem)/1.02 'Space Grotesk';letter-spacing:-.055em;margin:18px 0}.hero h1 span{background:linear-gradient(100deg,var(--cyan),#a8a0ff 65%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}.hero-sub{font:500 clamp(1.1rem,2.2vw,1.4rem) 'Space Grotesk';color:#d6def1;margin:0 0 18px}.lead{color:var(--muted);max-width:650px;font-size:1.02rem}.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;font-size:.92rem;transition:transform .25s,box-shadow .25s,border-color .25s}.btn:hover{transform:translateY(-3px)}.btn-primary{color:#07151b;background:linear-gradient(100deg,var(--cyan),#a5f3e9);box-shadow:0 10px 30px rgba(101,230,223,.17)}.btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.025)}.hero-card{position:relative;min-height:390px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(101,230,223,.11),rgba(154,140,255,.12) 55%,rgba(244,154,194,.07));display:grid;place-items:center;overflow:hidden;box-shadow:0 25px 90px rgba(0,0,0,.25)}.orb{position:absolute;width:260px;height:260px;border-radius:50%;background:linear-gradient(135deg,rgba(101,230,223,.8),rgba(154,140,255,.8));filter:blur(1px);opacity:.16;animation:float 7s ease-in-out infinite}.orbit{position:absolute;width:290px;height:290px;border:1px solid rgba(205,220,255,.24);border-radius:50%;animation:spin 22s linear infinite}.orbit:before,.orbit:after{content:'';position:absolute;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 24px var(--cyan)}.orbit:before{top:35px;left:30px}.orbit:after{bottom:40px;right:12px;background:var(--pink);box-shadow:0 0 24px var(--pink)}.initials{position:relative;font:700 7rem 'Space Grotesk';letter-spacing:-.09em;color:rgba(238,243,255,.94);text-shadow:0 12px 50px rgba(101,230,223,.25)}.hero-note{position:absolute;bottom:25px;left:25px;right:25px;text-align:center;color:#d9e4fa;font-size:.9rem}.scroll-hint{margin-top:40px;color:#7787a6;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}.section{padding:88px 0}.section-head{margin-bottom:34px}.kicker{color:var(--cyan);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.section h2{font:700 clamp(2rem,4vw,3rem) 'Space Grotesk';letter-spacing:-.04em;margin:8px 0 10px}.section-intro{color:var(--muted);max-width:690px;margin:0}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.panel{background:linear-gradient(145deg,rgba(21,31,56,.92),rgba(15,23,42,.92));border:1px solid var(--line);border-radius:20px;padding:27px}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}.fact strong{display:block;font:600 1rem 'Space Grotesk';margin-bottom:3px}.fact span{font-size:.82rem;color:var(--muted)}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{padding:20px;border:1px solid var(--line);border-radius:16px;background:rgba(17,26,48,.8);transition:.25s}.skill:hover,.project:hover{transform:translateY(-5px);border-color:rgba(101,230,223,.45)}.skill-top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px}.skill strong{font:600 1rem 'Space Grotesk'}.skill small{color:var(--muted);font-size:.75rem}.skill-track{height:6px;background:#26324d;border-radius:20px;overflow:hidden}.skill-fill{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));border-radius:20px;transition:width 1.25s cubic-bezier(.2,.7,.2,1)}.skill.visible .skill-fill{width:var(--level)}.skill-note{color:var(--muted);font-size:.78rem;margin-top:20px}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{padding:25px;border-radius:19px;border:1px solid var(--line);background:linear-gradient(150deg,rgba(21,31,56,.95),rgba(12,19,36,.95));transition:.3s}.project-number{color:var(--cyan);font:600 .8rem 'Space Grotesk';letter-spacing:.13em}.project h3{font:600 1.28rem 'Space Grotesk';margin:10px 0}.project p{color:var(--muted);font-size:.92rem}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:.75rem;color:#d6e2f9;padding:6px 10px;border-radius:30px;border:1px solid var(--line);background:rgba(255,255,255,.035)}.education{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{border-left:2px solid var(--cyan);padding:5px 0 5px 19px}.edu h3{font:600 1.05rem 'Space Grotesk';margin:0 0 5px}.edu p,.edu small{margin:0;color:var(--muted)}.competencies{display:flex;flex-wrap:wrap;gap:10px}.competencies span{padding:10px 14px;border-radius:12px;background:rgba(101,230,223,.06);border:1px solid rgba(101,230,223,.17);color:#d8f7f3;font-size:.86rem}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:34px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(110deg,rgba(101,230,223,.1),rgba(154,140,255,.1))}.contact-box h3{font:600 1.6rem 'Space Grotesk';margin:0 0 5px}.contact-box p{color:var(--muted);margin:0}.contact-links{display:flex;flex-direction:column;gap:9px;color:#dce7fb;font-size:.9rem}.contact-links a:hover{color:var(--cyan)}footer{padding:28px 0 38px;color:#7787a6;font-size:.8rem;border-top:1px solid var(--line);text-align:center}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:translateY(0)}@keyframes float{0%,100%{transform:translateY(-9px) scale(1)}50%{transform:translateY(12px) scale(1.06)}}@keyframes spin{to{transform:rotate(360deg)}}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding-top:130px}.hero-card{min-height:300px}.about-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 22px 22px;background:rgba(11,16,32,.97);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}.nav-links.open{display:flex}.menu-btn{display:block}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.hero{min-height:auto;padding:125px 0 65px}.hero h1{font-size:3.25rem}.section{padding:65px 0}.skills-grid,.projects,.education{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.panel{padding:21px}.hero-card{min-height:260px}.initials{font-size:5.5rem}.orbit{width:220px;height:220px}.contact-box{padding:24px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="text/babel">
+    const {useEffect,useState}=React;
+
+    const skills=[
+      {name:'SQL & MySQL',type:'Database',level:'78%'},
+      {name:'Python',type:'Programming',level:'72%'},
+      {name:'Pandas',type:'Data analysis',level:'68%'},
+      {name:'Microsoft Excel',type:'Spreadsheet',level:'70%'},
+      {name:'Power BI',type:'Visualization',level:'65%'},
+      {name:'Data Profiling',type:'Data quality',level:'75%'},
+      {name:'Data Cleaning',type:'Data preparation',level:'76%'},
+      {name:'Data Validation',type:'Data quality',level:'72%'},
+      {name:'Data Reconciliation',type:'Data quality',level:'62%'}
+    ];
+    const projects=[
+      {number:'01',title:'Data Quality Assessment & Monitoring',description:'A practical data-quality workflow focused on reviewing datasets and identifying missing values, duplicate records, invalid entries, and inconsistencies. The project description is based on the work outlined in my resume.',points:['Data profiling','Completeness & validity','Duplicate detection','SQL checks','Issue documentation']},
+      {number:'02',title:'Data Analysis & Power BI Dashboard',description:'A data-analysis project involving dataset cleaning and transformation, SQL-based retrieval and analysis, and dashboard reporting to communicate trends and key performance indicators.',points:['Python & Excel','SQL analysis','Power BI dashboard','Data visualization','Reporting']}
+    ];
+    const competencies=['Data Investigation','Data Quality Assessment','Analytical Thinking','Problem Solving','Attention to Detail','Documentation & Reporting','Time Management','Team Collaboration','Communication'];
+
+    function App(){
+      const [menuOpen,setMenuOpen]=useState(false);
+      useEffect(()=>{
+        const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+        document.querySelectorAll('.reveal,.skill').forEach(el=>observer.observe(el));
+        return ()=>observer.disconnect();
+      },[]);
+      const closeMenu=()=>setMenuOpen(false);
+      return <>
+        <header className="nav"><div className="wrap nav-inner">
+          <a className="brand" href="#home" onClick={closeMenu}>SUBBA<span>REDDY.</span></a>
+          <button className="menu-btn" aria-label="Toggle navigation" onClick={()=>setMenuOpen(!menuOpen)}>{menuOpen?'✕':'☰'}</button>
+          <nav className={`nav-links ${menuOpen?'open':''}`}>
+            {['About','Skills','Projects','Education','Contact'].map(item=><a key={item} href={'#'+item.toLowerCase()} onClick={closeMenu}>{item}</a>)}
+          </nav>
+        </div></header>
+
+        <main>
+          <section className="wrap hero" id="home">
+            <div className="reveal">
+              <div className="eyebrow">Aspiring Data Analyst · Data Quality Analyst</div>
+              <h1>SUBBA<span>REDDY</span></h1>
+              <p className="hero-sub">Turning data into clarity and useful insights.</p>
+              <p className="lead">MSc graduate building practical skills in data analytics and data quality management. Interested in data profiling, data validation, SQL analysis, and clear reporting that helps people make informed decisions.</p>
+              <div className="actions">
+                <a className="btn btn-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+                <a className="btn btn-ghost" href="mailto:subbareddy2000@gmail.com">Contact me</a>
+              </div>
+              <div className="scroll-hint">Scroll to explore ↓</div>
+            </div>
+            <div className="hero-card reveal" aria-label="Decorative initials graphic">
+              <div className="orb"></div><div className="orbit"></div><div className="initials">SR</div>
+              <div className="hero-note">Curious mind · Analytical approach · Continuous learning</div>
+            </div>
+          </section>
+
+          <section className="section" id="about"><div className="wrap">
+            <div className="section-head reveal"><div className="kicker">01 / About</div><h2>A little about me</h2><p className="section-intro">A growing foundation in analytics, with a strong interest in reliable data and meaningful reporting.</p></div>
+            <div className="about-grid">
+              <div className="panel reveal"><p>I am an MSc graduate aspiring to build a career in Data Analytics and Data Quality Management. I am developing my skills in SQL, Python, Pandas, Microsoft Excel, and Power BI. I enjoy learning how to identify data inconsistencies, clean and validate datasets, investigate data issues, and present findings in a clear way. I value analytical thinking, problem-solving, documentation, and attention to detail.</p></div>
+              <div className="facts reveal">
+                <div className="fact"><strong>Education</strong><span>Master of Science (MSc)</span></div>
+                <div className="fact"><strong>Based in</strong><span>Bengaluru, India</span></div>
+                <div className="fact"><strong>Focus</strong><span>Data Analytics</span></div>
+                <div className="fact"><strong>Interest</strong><span>Data Quality & Reporting</span></div>
+              </div>
+            </div>
+          </div></section>
+
+          <section className="section" id="skills"><div className="wrap">
+            <div className="section-head reveal"><div className="kicker">02 / Skills</div><h2>Tools & capabilities</h2><p className="section-intro">Technologies and concepts I am learning and practising. Progress bars are illustrative, not formal proficiency ratings.</p></div>
+            <div className="skills-grid">{skills.map(s=><div className="skill" key={s.name} style={{'--level':s.level}}><div className="skill-top"><strong>{s.name}</strong><small>{s.type}</small></div><div className="skill-track"><div className="skill-fill"></div></div></div>)}</div>
+            <p className="skill-note">Additional focus: data completeness, validity, consistency, uniqueness, duplicate detection, and reconciliation.</p>
+          </div></section>
+
+          <section className="section" id="projects"><div className="wrap">
+            <div className="section-head reveal"><div className="kicker">03 / Projects</div><h2>Selected practical work</h2><p className="section-intro">Project summaries based on the academic / practical projects listed in my resume.</p></div>
+            <div className="projects">{projects.map(p=><article className="project reveal" key={p.number}><div className="project-number">PROJECT {p.number}</div><h3>{p.title}</h3><p>{p.description}</p><div className="tags">{p.points.map(t=><span className="tag" key={t}>{t}</span>)}</div></article>)}</div>
+          </div></section>
+
+          <section className="section" id="education"><div className="wrap">
+            <div className="section-head reveal"><div className="kicker">04 / Education</div><h2>Education & strengths</h2><p className="section-intro">Academic details can be completed with the exact institution names and graduation years.</p></div>
+            <div className="panel reveal" style={{marginBottom:20}}><div className="education">
+              <div className="edu"><h3>Master of Science (MSc)</h3><p>University / College Name</p><small>Graduation year: To be added</small></div>
+              <div className="edu"><h3>Bachelor’s Degree</h3><p>University / College Name</p><small>Graduation year: To be added</small></div>
+            </div></div>
+            <div className="competencies reveal">{competencies.map(c=><span key={c}>{c}</span>)}</div>
+          </div></section>
+
+          <section className="section" id="contact"><div className="wrap">
+            <div className="section-head reveal"><div className="kicker">05 / Contact</div><h2>Let’s connect</h2><p className="section-intro">For professional opportunities, collaboration, or a conversation about data analytics.</p></div>
+            <div className="contact-box reveal"><div><h3>Get in touch</h3><p>I’m interested in learning, contributing, and growing in data analytics.</p></div><div className="contact-links"><a href="mailto:subbareddy2000@gmail.com">✉ subbareddy2000@gmail.com</a><a href="tel:+918105158932">☎ +91 8105158932</a><span>⌖ Bengaluru, Karnataka, India</span></div></div>
+          </div></section>
+        </main>
+        <footer><div className="wrap">© {new Date().getFullYear()} Subbareddy · Built with HTML, CSS, JavaScript & React</div></footer>
+      </>;
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+  </script>
+</body>
+</html>
